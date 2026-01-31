@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="QuickNews Hub - Your source for the latest real-time news across different categories">
+    <title>QuickNews Hub - Latest News Updates</title>
+    <!-- Performance Optimization: Preload critical CSS -->
+    <link rel="preload" href="css/styles.css" as="style">
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Preconnect to external domains for faster image loading -->
+    <link rel="preconnect" href="https://via.placeholder.com">
+    <!-- DNS Prefetch for faster resolution -->
+    <link rel="dns-prefetch" href="https://via.placeholder.com">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <!-- Top Navigation -->
+        <div class="nav-top">
+            <div class="container">
+                <div>
+                    <span>Thursday, January 9, 2026</span>
+                </div>
+                <div>
+                    <a href="#">About</a>
+                    <a href="#">Advertise</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Navigation -->
+        <nav class="nav-main">
+            <div class="container">
+                <div class="nav-container">
+                    <div class="logo">
+                        Quick<span>News Hub</span>
+                    </div>
+                    <ul class="nav-menu">
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="latest-news.html">Latest News</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search news...">
+                        <button>Search</button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breaking News Banner -->
+    <section class="breaking-news">
+        <div class="container">
+            <span class="breaking-label">BREAKING NEWS</span>
+            <p class="breaking-text">
+                Victoria bushfires force mass evacuations • Royal Commission announced for Bondi shooting • Australia wins Ashes 4-1 against England in Sydney
+            </p>
+        </div>
+    </section>
+
+    <!-- Top Headlines Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Top Headlines</h2>
+                <a href="latest-news.html" class="view-all">View All →</a>
+            </div>
+
+            <div class="grid grid-3">
+                <!-- News Card 1 -->
+                <article class="news-card">
+                    <img src="images/image1.png" alt="Victoria Bushfires" width="400" height="200" fetchpriority="high" onerror="this.src='https://via.placeholder.com/400x200?text=Victoria+Bushfires'">
+                    <div class="news-card-content">
+                        <span class="news-category">National</span>
+                        <h3><a href="article.html">Australians Brace for 'Property Loss or Worse' as Bushfires Destroy Homes</a></h3>
+                        <div class="news-meta">
+                            <span>Jan 9, 2026</span>
+                            <span>12 hours ago</span>
+                        </div>
+                        <p class="news-excerpt">
+                            All regions in Victoria are facing 'catastrophic' or 'extreme' fire warnings as bushfires continue to devastate communities across the state...
+                        </p>
+                        <a href="article.html" class="btn">Read More</a>
+                    </div>
+                </article>
+
+                <!-- News Card 2 -->
+                <article class="news-card">
+                    <img src="images/image2.png" alt="Bondi Shooting" width="400" height="200" loading="lazy" onerror="this.src='https://via.placeholder.com/400x200?text=Bondi+Investigation'">
+                    <div class="news-card-content">
+                        <span class="news-category">National</span>
+                        <h3><a href="article.html">Australia PM Announces Royal Commission into Bondi Shooting</a></h3>
+                        <div class="news-meta">
+                            <span>Jan 8, 2026</span>
+                            <span>1 day ago</span>
+                        </div>
+                        <p class="news-excerpt">
+                            Anthony Albanese had previously resisted such an inquiry despite pressure from the Jewish community following the deadly attack...
+                        </p>
+                        <a href="article.html" class="btn">Read More</a>
+                    </div>
+                </article>
+
+                <!-- News Card 3 -->
+                <article class="news-card">
+                    <img src="images/image3.png" alt="Ashes Cricket" width="400" height="200" loading="lazy" onerror="this.src='https://via.placeholder.com/400x200?text=Ashes+Cricket'">
+                    <div class="news-card-content">
+                        <span class="news-category">Sports</span>
+                        <h3><a href="article.html">England Beaten as Australia Win Ashes 4-1</a></h3>
+                        <div class="news-meta">
+                            <span>Jan 8, 2026</span>
+                            <span>1 day ago</span>
+                        </div>
+                        <p class="news-excerpt">
+                            Australia complete a nervy five-wicket victory over England on day five of the final Ashes Test in Sydney to seal a 4-1 series win...
+                        </p>
+                        <a href="article.html" class="btn">Read More</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Stories Section -->
+    <section class="section" style="background-color: white;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Trending Stories</h2>
+                <a href="latest-news.html" class="view-all">View All →</a>
+            </div>
+
+            <div class="grid grid-4">
+                <!-- Trending Card 1 -->
+                <article class="news-card">
+                    <img src="images/image4.png" alt="Damien Martyn" width="400" height="200" loading="lazy" onerror="this.src='https://via.placeholder.com/400x200?text=Cricket+Recovery'">
+                    <div class="news-card-content">
+                        <span class="news-category">Sports</span>
+                        <h3><a href="article.html">Ex-Australia Batter Martyn Wakes from Coma in 'Miracle' Recovery</a></h3>
+                        <div class="news-meta">
+                            <span>Jan 4, 2026</span>
+                        </div>
+                        <a href="article.html" class="btn">Read More</a>
+                    </div>
+                </article>
+
+                <!-- Trending Card 2 -->
+                <article class="news-card">
+                    <img src="images/image2.png" alt="Royel Otis" width="400" height="200" loading="lazy" onerror="this.src='https://via.placeholder.com/400x200?text=Royel+Otis'">
+                    <div class="news-card-content">
+                        <span class="news-category">Entertainment</span>
+                        <h3><a href="article.html">Reluctant Rockers Royel Otis Tipped for Success</a></h3>
+                        <div class="news-meta">
+                            <span>Jan 5, 2026</span>
+                        </div>
+                        <a href="article.html" class="btn">Read More</a>
+                    </div>
+                </article>
+
+                <!-- Trending Card 3 -->
+                <article class="news-card">
+                    <img src="images/deport.png" alt="Neo-Nazi Deportation" width="400" height="200" loading="lazy" onerror="this.src='https://via.placeholder.com/400x200?text=Deportation+News'">
+                    <div class="news-card-content">
+                        <span class="news-category">International</span>
+                        <h3><a href="article.html">Australia to Deport British Man Over Alleged Neo-Nazi Links</a></h3>
+                        <div class="news-meta">
+                            <span>Jan 8, 2026</span>
+                        </div>
+                        <a href="article.html" class="btn">Read More</a>
+                    </div>
+                </article>
+
+                <!-- Trending Card 4 -->
+                <article class="news-card">
+                    <img src="images/image5.png" alt="Australian Skier" width="400" height="200" loading="lazy" onerror="this.src='https://via.placeholder.com/400x200?text=Winter+Olympics'">
+                    <div class="news-card-content">
+                        <span class="news-category">Sports</span>
+                        <h3><a href="article.html">Australian Skier Brown, 15, Earns Historic Win</a></h3>
+                        <div class="news-meta">
+                            <span>Jan 4, 2026</span>
+                        </div>
+                        <a href="article.html" class="btn">Read More</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Shortcuts Section -->
+    <section class="section category-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Browse by Category</h2>
+            </div>
+
+            <div class="grid grid-4">
+                <a href="categories.html#national">
+                    <div class="category-card" style="background: linear-gradient(135deg, #e74c3c, #c0392b);">
+                        <h3>National</h3>
+                        <p class="category-count">120 Articles</p>
+                    </div>
+                </a>
+
+                <a href="categories.html#international">
+                    <div class="category-card" style="background: linear-gradient(135deg, #3498db, #2980b9);">
+                        <h3>International</h3>
+                        <p class="category-count">95 Articles</p>
+                    </div>
+                </a>
+
+                <a href="categories.html#technology">
+                    <div class="category-card" style="background: linear-gradient(135deg, #9b59b6, #8e44ad);">
+                        <h3>Technology</h3>
+                        <p class="category-count">87 Articles</p>
+                    </div>
+                </a>
+
+                <a href="categories.html#sports">
+                    <div class="category-card" style="background: linear-gradient(135deg, #f39c12, #e67e22);">
+                        <h3>Sports</h3>
+                        <p class="category-count">103 Articles</p>
+                    </div>
+                </a>
+
+                <a href="categories.html#business">
+                    <div class="category-card" style="background: linear-gradient(135deg, #1abc9c, #16a085);">
+                        <h3>Business</h3>
+                        <p class="category-count">76 Articles</p>
+                    </div>
+                </a>
+
+                <a href="categories.html#entertainment">
+                    <div class="category-card" style="background: linear-gradient(135deg, #e91e63, #c2185b);">
+                        <h3>Entertainment</h3>
+                        <p class="category-count">68 Articles</p>
+                    </div>
+                </a>
+
+                <a href="categories.html#science">
+                    <div class="category-card" style="background: linear-gradient(135deg, #00bcd4, #0097a7);">
+                        <h3>Science</h3>
+                        <p class="category-count">41 Articles</p>
+                    </div>
+                </a>
+
+                <a href="categories.html#health">
+                    <div class="category-card" style="background: linear-gradient(135deg, #4caf50, #388e3c);">
+                        <h3>Health</h3>
+                        <p class="category-count">54 Articles</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>QuickNews Hub</h3>
+                    <p>Your trusted source for the latest news from around the world. Stay informed with real-time updates across all categories.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="latest-news.html">Latest News</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="categories.html#national">National</a></li>
+                        <li><a href="categories.html#international">International</a></li>
+                        <li><a href="categories.html#technology">Technology</a></li>
+                        <li><a href="categories.html#sports">Sports</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 QuickNews Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
